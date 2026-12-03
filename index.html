@@ -1,1 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GJJ Security | Professional Security Services</title>
 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: white;
+    color: #171717;
+}
+
+header {
+    background: #111;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #d00000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 540px;
+    background: linear-gradient(90deg, #111 35%, #111c),
+    url('https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1600&q=85');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #e00000;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d00000;
+    color: white;
+    padding: 15px 28px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+}
+
+.section-title span {
+    color: #d00000;
+}
+
+.about {
+    background: #f5f5f5;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    padding: 30px;
+    background: #f5f5f5;
+    border-bottom: 4px solid #d00000;
+    text-align: center;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.careers {
+    background: #171717;
+    color: white;
+    text-align: center;
+}
+
+.careers p {
+    margin: 20px auto;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background: #080808;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+footer span {
+    color: #e00000;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">GJJ <span>SECURITY</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>YOUR SAFETY.<br><span>OUR PRIORITY.</span></h1>
+        <p>
+        Welcome to GJJ Security. We are committed to building
+        a professional security presence through dedication,
+        discipline and a commitment to safety.
+        </p>
+        <a href="#contact" class="btn">GET IN TOUCH</a>
+    </div>
+</div>
+
+<section class="about" id="about">
+    <div class="section-title">
+        <h2>ABOUT <span>GJJ SECURITY</span></h2>
+    </div>
+    <p>
+    GJJ Security is a security company based in Pretoria,
+    South Africa. We aim to provide professional security
+    solutions and build lasting relationships with our clients.
+    </p>
+</section>
+
+<section id="services">
+    <div class="section-title">
+        <h2>OUR <span>SERVICES</span></h2>
+        <p>Explore our security solutions.</p>
+    </div>
+
+    <div class="services-grid">
+        <div class="card">
+            <h3>Security Guarding</h3>
+            <p>Professional security personnel for your security requirements.</p>
+        </div>
+
+        <div class="card">
+            <h3>Access Control</h3>
+            <p>Managing and monitoring access to premises.</p>
+        </div>
+
+        <div class="card">
+            <h3>Patrol Services</h3>
+            <p>Security patrol solutions for properties and businesses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Event Security</h3>
+            <p>Security support for events and organised gatherings.</p>
+        </div>
+    </div>
+</section>
+
+<section class="careers">
+    <h2>BUILD YOUR CAREER WITH GJJ SECURITY</h2>
+    <p>
+    Interested in joining our team?
+    Keep an eye on our recruitment opportunities
+    and follow our official channels for vacancies.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <div class="section-title">
+        <h2>CONTACT <span>US</span></h2>
+    </div>
+    <p>Interested in our security solutions?</p>
+    <p>Get in touch with our team to discuss your requirements.</p>
+    <br>
+    <p><strong>GJJ Security</strong></p>
+    <p>Pretoria, South Africa</p>
+    <p>Official contact details to be added.</p>
+</section>
+
+<footer>
+    <p>© 2026 <span>GJJ Security</span>. All Rights Reserved.</p>
+    <p>Professionalism | Commitment | Security</p>
+</footer>
+
+</body>
+</html>
